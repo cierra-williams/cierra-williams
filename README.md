@@ -4,7 +4,7 @@
 
 I'm a data analytics professional with a background in insurance, financial operations, compliance, retail leadership, and customer-focused operations. I enjoy turning business data into clear insights that help teams understand performance, identify problems, and make better decisions.
 
-I hold a **Bachelor of Science in Data Analytics from Southern New Hampshire University**, graduating Summa Cum Laude with a **4.0 GPA** and recognition on the **President’s List**.
+I hold a **Bachelor of Science in Data Analytics from Southern New Hampshire University**, where I graduated **Summa Cum Laude** with a **4.0 GPA** and earned recognition on the **President’s List**.
 
 ## 🛠️ Skills
 
